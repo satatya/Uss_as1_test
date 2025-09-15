@@ -19,3 +19,8 @@ Dashboard: View all your grievances in a responsive table with columns for ID, C
 Local Persistence: User data and grievances stored in browser's localStorage for session persistence.
 Responsive Design: Mobile-friendly layout using Tailwind CSS.
 Professional UI: Blue-orange theme with hover effects on buttons for a modern, engaging look.
+
+
+### For basic security, I have made the credentials to login as follows:
+Username : satatya
+Password : 1234
